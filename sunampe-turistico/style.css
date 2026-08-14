@@ -1,0 +1,445 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+:root {
+    --azul: #087bc1;
+    --azul-oscuro: #07527f;
+    --celeste: #eaf6ff;
+    --fondo: #f4f7fb;
+    --blanco: #ffffff;
+    --texto: #2d3748;
+    --gris: #64748b;
+    --borde: #dbe6ef;
+    --sombra: 0 8px 24px rgba(20, 50, 75, 0.10);
+    --sombra-hover: 0 16px 34px rgba(20, 50, 75, 0.17);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.65;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+header {
+    background: linear-gradient(135deg, #087bc1, #0aa6d8);
+    color: white;
+    text-align: center;
+    padding: 52px 20px 45px;
+}
+
+.hero {
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero-icono {
+    display: inline-flex;
+    width: 62px;
+    height: 62px;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 44px;
+    letter-spacing: 0.3px;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 18px;
+}
+
+
+/* =========================
+   MENÚ
+========================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(4, 77, 128, 0.97);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.menu {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 13px;
+    border-radius: 9px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.25s ease;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.17);
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   CONTENEDORES
+========================= */
+
+main {
+    width: 100%;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
+    scroll-margin-top: 75px;
+}
+
+.presentacion {
+    margin-top: 35px;
+    margin-bottom: 10px;
+    padding: 28px 30px;
+    background: white;
+    border-left: 5px solid var(--azul);
+    border-radius: 16px;
+    box-shadow: var(--sombra);
+}
+
+.presentacion h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.presentacion p {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   TÍTULOS DE SECCIÓN
+========================= */
+
+.titulo-seccion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 28px;
+    text-align: left;
+}
+
+.icono-seccion {
+    width: 54px;
+    height: 54px;
+    flex: 0 0 54px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    background: var(--celeste);
+    box-shadow: 0 6px 16px rgba(8, 123, 193, 0.14);
+    font-size: 27px;
+}
+
+h2 {
+    color: var(--azul);
+    margin: 0;
+    font-size: 27px;
+}
+
+.titulo-seccion p {
+    margin: 2px 0 0;
+    color: var(--gris);
+    font-size: 14px;
+}
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.tarjeta {
+    background: var(--blanco);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--borde);
+    box-shadow: var(--sombra);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--sombra-hover);
+}
+
+.imagen-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.tarjeta img {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.tarjeta:hover img {
+    transform: scale(1.045);
+}
+
+.badge {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--azul-oscuro);
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+}
+
+.contenido {
+    padding: 18px;
+}
+
+.tarjeta h3 {
+    color: var(--azul);
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.resumen {
+    margin: 0 0 14px;
+    color: #4b5563;
+    font-size: 14px;
+}
+
+
+/* =========================
+   DETALLES INTERACTIVOS
+   (SIN JAVASCRIPT)
+========================= */
+
+details {
+    border-top: 1px solid #e6edf3;
+    padding-top: 12px;
+}
+
+summary {
+    display: inline-block;
+    cursor: pointer;
+    color: white;
+    background: var(--azul);
+    padding: 8px 13px;
+    border-radius: 9px;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.2s ease;
+    list-style: none;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary:hover {
+    background: var(--azul-oscuro);
+    transform: translateY(-1px);
+}
+
+details[open] summary {
+    margin-bottom: 12px;
+}
+
+details[open] summary::after {
+    content: " ▲";
+}
+
+details:not([open]) summary::after {
+    content: " ▼";
+}
+
+details p {
+    margin: 0;
+    font-size: 14px;
+    text-align: left;
+}
+
+
+/* =========================
+   TABLA
+========================= */
+
+.tabla-contenedor {
+    overflow-x: auto;
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+}
+
+table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th,
+table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e4eaf0;
+}
+
+table th {
+    background: var(--azul);
+    color: white;
+}
+
+table tbody tr {
+    transition: 0.2s ease;
+}
+
+table tbody tr:hover {
+    background: #eef8ff;
+}
+
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+
+footer {
+    width: 100%;
+    background: #1f2933;
+    color: white;
+    text-align: center;
+    padding: 34px 20px;
+    margin-top: 20px;
+}
+
+.footer-contenido {
+    max-width: 900px;
+    margin: auto;
+}
+
+.footer-icono {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+
+    nav a {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 620px) {
+
+    header {
+        padding: 38px 15px 32px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .contenedor {
+        padding: 32px 14px;
+    }
+
+    .presentacion {
+        margin: 20px 14px 0;
+        padding: 22px;
+    }
+
+    .presentacion h2 {
+        font-size: 21px;
+    }
+
+    .titulo-seccion {
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta img {
+        height: 220px;
+    }
+
+    .menu {
+        padding: 7px 10px;
+    }
+}
